@@ -1,0 +1,20 @@
+name: Auto Unfollow Non-Followers
+
+on:
+  schedule:
+    - cron: "30 12 * * 1"
+  workflow_dispatch:
+
+jobs:
+  unfollow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v6
+
+      - name: Run unfollow check
+        env:
+          GH_TOKEN: ${{ secrets.PERSONAL_FOLLOW_TOKEN }}
+          WHITELIST_USERS: ${{ secrets.WHITELIST_USERS }}
+          APP_ENV: production
+        run: python3 .github/scripts/unfollow.py
