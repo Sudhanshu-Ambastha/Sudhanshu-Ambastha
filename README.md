@@ -35,8 +35,7 @@ Passionate developer focused on creative problem-solving, efficient tooling, and
 <table>
   <tr>
     <td align="center">
-      <!-- <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Sudhanshu-Ambastha&show_icons=true&langs_count=8&locale=en&layout=compact&theme=radical" alt="Top Languages" /> -->
-      <img src="https://gitranks.com/badge/user/Sudhanshu-Ambastha/profile-card.svg" alt="Git Ranks Stats" />
+      <img src="https://vani-stats.vercel.app/api?username=TheOneOh1&theme=dark&max_langs=5" alt="Top Languages" />
     </td>
     <td align="center">
       <img src="https://github-readme-streak-stats-git-main-davids-projects-ad77adcc.vercel.app/?user=Sudhanshu-Ambastha&theme=radical" alt="GitHub Stats" />
